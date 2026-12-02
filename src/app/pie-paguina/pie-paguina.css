@@ -1,0 +1,37 @@
+.pie-paguina {
+  background-color: #1f2937;
+  color: #f9fafb;
+  text-align: center;
+  padding: 24px 16px;
+  margin-top: 3rem;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+.pie-paguina p {
+  margin: 0 0 12px 0;
+  font-size: 0.9rem;
+}
+
+.pie-paguina ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.pie-paguina a {
+  color: #d1d5db;
+  text-decoration: none;
+  font-size: 0.875rem;
+  transition: color 0.2s ease;
+}
+
+.pie-paguina a:hover {
+  color: #10b981;
+}

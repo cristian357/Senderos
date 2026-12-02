@@ -1,0 +1,20 @@
+@let r = refugio();
+
+<div class="tarjeta-refugio">
+  <h2>{{ r.nombre }}</h2>
+  <p>Capacidad: {{ r.capacidad }}</p>
+
+  <ul>
+    @for (servicio of r.servicios; track servicio) {
+      <li>{{ servicio }}</li>
+    } @empty {
+      <li>Sin servicios</li>
+    }
+  </ul>
+
+  @if (r.tieneAgua) {
+    <p class="con-agua">Con agua</p>
+  }
+
+  <button type="button" (click)="reservarRefugio()">Reservar</button>
+</div>
