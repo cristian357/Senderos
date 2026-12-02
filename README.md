@@ -1,60 +1,84 @@
+```markdown
 # Senderos
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.2.0.
+Este proyecto se generó utilizando [Angular CLI](https://github.com/angular/angular-cli) versión 22.2.0.
 
-## Development server
+## Servidor de desarrollo
 
-To start a local development server, run:
+Para iniciar el servidor de desarrollo local de **Senderos**, ejecuta:
 
 ```bash
 ng serve
+
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Una vez que el servidor esté en ejecución, abre tu navegador y ve a `http://localhost:4200/`. La aplicación se recargará automáticamente cada vez que modifiques alguno de los archivos fuente dentro de `src/`.
 
-## Code scaffolding
+## Generación de código
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Angular CLI incluye herramientas para escalar los módulos de **Senderos**. Por ejemplo, para generar componentes propios del dominio (como una vista de rutas o mapas), ejecuta:
 
 ```bash
-ng generate component component-name
+ng generate component features/mapa-senderos
+ng generate component shared/tarjeta-ruta
+
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Si necesitas crear servicios para gestionar los datos de las rutas o el estado de la aplicación:
+
+```bash
+ng generate service core/services/senderos
+
+```
+
+Para ver la lista completa de esquemas disponibles (como `components`, `directives`, `pipes` o `guards`), ejecuta:
 
 ```bash
 ng generate --help
+
 ```
 
-## Building
+## Compilación
 
-To build the project run:
+Para compilar **Senderos**, ejecuta:
 
 ```bash
 ng build
+
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Esto compilará el proyecto y guardará los artefactos listos para despliegue en el directorio `dist/senderos/`. Por defecto, la compilación de producción optimiza la aplicación para obtener el máximo rendimiento y velocidad.
 
-## Running unit tests
+## Ejecución de pruebas unitarias
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+Para ejecutar las pruebas unitarias de los componentes y servicios de **Senderos** con el corredor de pruebas [Vitest](https://vitest.dev/), usa el siguiente comando:
 
 ```bash
 ng test
+
 ```
 
-## Running end-to-end tests
+## Ejecución de pruebas de extremo a extremo
 
-For end-to-end (e2e) testing, run:
+Para realizar pruebas de extremo a extremo (*end-to-end* o *e2e*) sobre los flujos principales de **Senderos**, ejecuta:
 
 ```bash
 ng e2e
+
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+Angular CLI no incluye un marco de pruebas de extremo a extremo por defecto. Puedes elegir el que mejor se adapte a tus necesidades (como Cypress o Playwright).
 
-## Additional Resources
+## Recursos adicionales
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
-# Senderos
+Para obtener más información sobre el uso de Angular CLI, incluidas referencias detalladas de comandos, visita la página [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli).
+
+```
+
+<ElicitationsGroup message="¿Qué te gustaría agregar a este archivo README.md?">
+  <Elicitation label="Añadir instalación y variables de entorno" query="Añade secciones de requisitos previos, instalación de dependencias y configuración de variables de entorno al README de Senderos."/>
+  <Elicitation label="Agregar estructura de carpetas del proyecto" query="Agrega una sección con el árbol de estructura de carpetas recomendada para el proyecto Senderos en Angular."/>
+  <Elicitation label="Incluir introducción y funcionalidades" query="Redacta una introducción descriptiva para el README explicando qué es Senderos y cuáles son sus funcionalidades principales."/>
+</ElicitationsGroup>
+
+```
